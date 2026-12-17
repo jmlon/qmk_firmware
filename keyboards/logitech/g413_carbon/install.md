@@ -75,12 +75,18 @@ All the remaining commands are run from the `qmk_firmware` folder.
 
 Unplug the keyboard's USB cable, then connect:
 
-| ST-Link | Keyboard board |
-|---|---|
-| GND | GND |
-| SWCLK | pad marked `CLK` |
-| SWDIO | pad marked `DIO` |
-| 3.3 V | 3.3 V |
+| ST-Link | Keyboard board | Wire in the photo |
+|---|---|---|
+| GND | pad with the yellow GND label in the photo | gray |
+| 3.3 V | pad between GND and `CLK`, yellow 3.3V label in the photo | purple |
+| SWCLK | pad marked `CLK` | blue |
+| SWDIO | pad marked `DIO`, near the chip | green |
+
+![ST-Link V2 wires soldered to the GND, 3.3 V, CLK and DIO pads, between the USB cable connector and the chip](LogitechG413-STLinkV2.jpg)
+
+The yellow labels were added to the photo; they are not printed on the board. The pin
+order differs between ST-Link models, so follow the names printed on yours, not the
+wire positions in the photo. Make sure neighbouring pads do not touch each other.
 
 Check the connection and the state of the read protection. This changes nothing:
 
