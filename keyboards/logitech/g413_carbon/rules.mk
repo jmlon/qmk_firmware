@@ -19,3 +19,6 @@ SRC += g413_carbon_eeprom.c
 # marker as ST's, hence BOOTLOADER = stm32-dfu with only the addresses changed.
 STM32_BOOTLOADER_ADDRESS = 0x08000000
 DFU_ARGS = -d 0483:DF11 -a 0 -s 0x08002000:leave
+
+# Per-key debouncing, see DEBOUNCE in config.h.
+DEBOUNCE_TYPE = sym_defer_pk

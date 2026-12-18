@@ -18,3 +18,7 @@
 #define BACKLIGHT_PAL_MODE 2
 #define BACKLIGHT_PWM_COUNTER_FREQUENCY 2000000
 #define BACKLIGHT_PWM_PERIOD 1024
+
+// Romer-G switches can chatter as they wear, which shows up as doubled letters.
+// Filter each key separately, and for longer than QMK's default of 5 ms.
+#define DEBOUNCE 10

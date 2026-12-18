@@ -103,6 +103,16 @@ Add a line to your keymap's `rules.mk`:
 
 There are 56 KB for the firmware, and the default one uses about 25 KB.
 
+### Doubled letters (debouncing)
+
+A switch's contacts bounce for a few milliseconds when pressed or released, and the
+firmware ignores changes shorter than `DEBOUNCE` milliseconds. This keyboard uses
+10 ms with a separate timer per key, set in `config.h` and `rules.mk` in
+`keyboards/logitech/g413_carbon/`. If a worn key still types twice, raise it in
+steps, for example to 15 or 20; higher values add a slight delay. See QMK's
+[debounce documentation](https://docs.qmk.fm/feature_debounce_type) for the other
+methods.
+
 ### Backlight levels
 
 Edit `backlight` in `keyboard.json`: `levels` is the number of brightness steps and
